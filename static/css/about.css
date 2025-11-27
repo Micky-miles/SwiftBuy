@@ -1,0 +1,23 @@
+#main{
+    display: flex;
+
+}
+h1{
+    text-align: center;
+    
+    
+}
+.body{
+    background-color: whitesmoke;
+    margin-right: 50px;
+}
+ .about{
+    border-radius: 10px;
+    margin-bottom: 60px;
+    border-style:groove;
+ }
+ .about:hover{
+    transform: scale(1.05);
+    transition:all 0.3s ease-in-out;
+    cursor: grab;
+ }
